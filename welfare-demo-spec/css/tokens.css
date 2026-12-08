@@ -1,0 +1,44 @@
+/* WelfareTrack · design tokens
+   Typography: Poppins, bundled locally in /fonts (latin subset) so the demo works offline. */
+@font-face{font-family:"Poppins";font-style:normal;font-weight:300;font-display:swap;src:url("../fonts/Poppins-300.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/Poppins-400.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/Poppins-500.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("../fonts/Poppins-600.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/Poppins-700.woff2") format("woff2");unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+:root{
+  /* brand */
+  --c-primary:#17365D; --c-primary-700:#0F2745; --c-primary-600:#204A7A; --c-primary-500:#2F6BA8;
+  --c-primary-100:#D9E4F1; --c-primary-50:#EEF2F7;
+  --c-accent:#0F7C8C;  --c-accent-600:#0B6573; --c-accent-100:#BFE3E8; --c-accent-50:#DFF1F3;
+  --c-leader:#5A3E8C;  --c-leader-600:#47306F; --c-leader-100:#D9CDEE; --c-leader-50:#EEE8F7;
+  /* status */
+  --c-success:#2E7D5B; --c-success-700:#1F5F44; --c-success-50:#E3F2EA;
+  --c-warning:#D9731A; --c-warning-700:#9A4F0C; --c-warning-50:#FBEBDD;
+  --c-danger:#B83A3A;  --c-danger-700:#8E2A2A;  --c-danger-50:#F8E1E1;
+  --c-info:#2B6CB0;    --c-info-700:#1E4E85;    --c-info-50:#E3EEF9;
+  --c-teal:#0F7C8C;
+  /* neutrals */
+  --c-text:#1E2329; --c-text-2:#3A4452; --c-muted:#5B6573; --c-border:#D5DCE5; --c-border-soft:#E6EBF1;
+  --c-bg:#F4F6F9; --c-surface:#FFFFFF; --c-surface-2:#F9FAFC;
+  /* priority */
+  --p1:#B83A3A; --p2:#D9731A; --p3:#2B6CB0; --p4:#5B6573;
+  /* gradients */
+  --grad-brand:linear-gradient(135deg,#102A4A 0%,#17365D 45%,#1F5A8F 100%);
+  --grad-teal:linear-gradient(135deg,#0B6573 0%,#0F7C8C 60%,#2A9DAD 100%);
+  --grad-leader:linear-gradient(135deg,#3A2766 0%,#5A3E8C 60%,#7A5CB0 100%);
+  --grad-success:linear-gradient(135deg,#1F5F44 0%,#2E7D5B 100%);
+  /* type */
+  --font:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --fs-xs:12px; --fs-sm:13px; --fs-md:15px; --fs-lg:18px; --fs-xl:22px; --fs-2xl:28px; --fs-3xl:36px;
+  /* spacing (4px scale) */
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:20px; --s6:24px; --s8:32px; --s10:40px; --s12:48px;
+  --r-sm:8px; --r-md:12px; --r-lg:18px; --r-xl:24px; --r-pill:999px;
+  --shadow-1:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.06);
+  --shadow-2:0 4px 6px -1px rgba(16,24,40,.07),0 12px 24px -6px rgba(16,24,40,.10);
+  --shadow-3:0 20px 40px -12px rgba(15,39,69,.28);
+  --ring:0 0 0 3px rgba(15,124,140,.35);
+  /* layout */
+  --sidebar-w:252px; --topbar-h:64px; --phone-w:390px; --phone-h:812px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}

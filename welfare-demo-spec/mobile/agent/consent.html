@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Consent · WelfareTrack</title>
+<link rel="stylesheet" href="../../css/tokens.css">
+<link rel="stylesheet" href="../../css/base.css">
+<link rel="stylesheet" href="../../css/components.css">
+<link rel="stylesheet" href="../../css/icons.css">
+<link rel="stylesheet" href="../../css/mobile-ui.css">
+<link rel="stylesheet" href="../../css/desktop-ui.css">
+<link rel="stylesheet" href="../../css/mobile.css">
+</head>
+<body>
+<div class="frame-caption"><b>A3</b> · Consent<div class="switch-group"><details class="dropdown role-switch"><summary aria-label="Switch role"><i class="ic ic-repeat" aria-hidden="true"></i><span>Switch role</span><i class="ic ic-chevron-down ic-sm" aria-hidden="true"></i></summary><div class="dropdown-menu"><div class="dm-head">Visitors and citizens</div><a href="../public/home.html"><i class="ic ic-globe" aria-hidden="true"></i><span>Public visitor</span></a><a href="../citizen/home.html"><i class="ic ic-user" aria-hidden="true"></i><span>Beneficiary</span></a><a href="../agent/home.html" class="current" aria-current="true"><i class="ic ic-user-check" aria-hidden="true"></i><span>Community agent</span><i class="ic ic-check ic-sm" aria-hidden="true"></i></a><a href="../field/tasks.html"><i class="ic ic-map-pin" aria-hidden="true"></i><span>Field officer</span></a><div class="dm-head">Complaint levels</div><a href="../officer/home.html"><i class="ic ic-flag" aria-hidden="true"></i><span>Case officer · L1</span></a><a href="../supervisor/home.html"><i class="ic ic-building" aria-hidden="true"></i><span>Office head · L2</span></a><a href="../district/overview.html"><i class="ic ic-map" aria-hidden="true"></i><span>District officer · L3</span></a><a href="../regional/overview.html"><i class="ic ic-globe" aria-hidden="true"></i><span>Regional director · L4</span></a><a href="../hq/dashboard.html"><i class="ic ic-chart" aria-hidden="true"></i><span>HQ director · L5</span></a><a href="../leader/today.html"><i class="ic ic-star" aria-hidden="true"></i><span>Top leadership · L6</span></a><div class="dm-head">Units</div><a href="../finance/incoming.html"><i class="ic ic-banknote" aria-hidden="true"></i><span>Finance officer</span></a><a href="../integrity/inbox.html"><i class="ic ic-shield" aria-hidden="true"></i><span>Integrity investigator</span></a><a href="../audit/plans.html"><i class="ic ic-clipboard" aria-hidden="true"></i><span>Auditor</span></a><a href="../callcentre/desk.html"><i class="ic ic-phone" aria-hidden="true"></i><span>Call-centre agent</span></a><a href="../admin/users.html"><i class="ic ic-sliders" aria-hidden="true"></i><span>Administrator</span></a><hr><a href="../index.html"><i class="ic ic-grid" aria-hidden="true"></i><span>All roles and demo stories</span></a></div></details><div class="view-switch " role="group" aria-label="Switch between mobile and desktop view"><a class="active" href="#" aria-current="true"><i class="ic ic-smartphone" aria-hidden="true"></i><span>Mobile</span></a><a class="" href="../../desktop/agent/consent.html"><i class="ic ic-grid" aria-hidden="true"></i><span>Desktop</span></a></div></div></div>
+<div class="phone">
+<header class="app-bar"><div class="status-bar"><span>10:00</span><span class="sb-icons"><i class="sb-sig"></i><i class="sb-bat"></i></span></div><div class="app-bar-row"><a class="app-back" href="find-person.html" aria-label="Back"><i class="ic ic-chevron-left" aria-hidden="true"></i></a><h1>Consent</h1><div class="row"><a class="icon-btn" href="home.html" aria-label="Home"><i class="ic ic-home" aria-hidden="true"></i></a></div></div></header>
+<main class="screen">
+<div id="done-listen" class="alert success target-alert" role="status"><i class="ic ic-check-circle" aria-hidden="true"></i><div>Reading aloud. Tap the page again to stop.</div></div>
+<div class="card"><div class="card-body"><p>“I agree that <b>Mary Joseph</b> at Community Centre 3 may open my record and file a complaint on my behalf. I understand the case will be saved in my name and that I can see what was filed in my own app.”</p>
+<a class="btn btn-secondary btn-block mt-4" href="#act-listen"><i class="ic ic-volume" aria-hidden="true"></i> Read aloud</a></div></div>
+<form action="complaint.html" method="get"><label class="checkbox"><input type="checkbox" id="otp" name="otp" checked><span>The person entered their OTP on their own phone</span></label>
+<div class="cta-bar"><button class="btn btn-primary btn-lg btn-block" type="submit"><i class="ic ic-check" aria-hidden="true"></i> Capture consent</button></div></form>
+
+</main>
+<div id="act-listen" class="modal" role="dialog" aria-modal="true" aria-label="Read aloud"><div class="modal-box"><div class="modal-head"><h2>Read aloud</h2><a class="modal-x" href="#" aria-label="Close"><i class="ic ic-x" aria-hidden="true"></i></a></div><form action="consent.html#done-listen" method="get"><div class="modal-scroll"><div class="center-block" style="padding:var(--s2) 0"><span class="big-check" style="width:84px;height:84px;font-size:38px"><i class="ic ic-volume" aria-hidden="true"></i></span><div class="timer is-ok" style="width:100%"><span style="width:12%"></span></div></div><div class="field"><span class="label">Speed</span><div class="chip-group " role="radiogroup"><input type="radio" name="ls-s" id="ls-s-0"><label for="ls-s-0">Slow</label><input type="radio" name="ls-s" id="ls-s-1" checked><label for="ls-s-1">Normal</label><input type="radio" name="ls-s" id="ls-s-2"><label for="ls-s-2">Fast</label></div></div></div><div class="modal-actions"><a href="#" class="btn btn-ghost">Cancel</a><button class="btn btn-primary" type="submit"><i class="ic ic-play" aria-hidden="true"></i> Start</button></div></form></div></div>
+</div>
+</body>
+</html>

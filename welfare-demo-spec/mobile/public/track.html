@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track · WelfareTrack</title>
+<link rel="stylesheet" href="../../css/tokens.css">
+<link rel="stylesheet" href="../../css/base.css">
+<link rel="stylesheet" href="../../css/components.css">
+<link rel="stylesheet" href="../../css/icons.css">
+<link rel="stylesheet" href="../../css/mobile-ui.css">
+<link rel="stylesheet" href="../../css/desktop-ui.css">
+<link rel="stylesheet" href="../../css/mobile.css">
+</head>
+<body>
+<div class="frame-caption"><b>P11</b> · Track<div class="switch-group"><details class="dropdown role-switch"><summary aria-label="Switch role"><i class="ic ic-repeat" aria-hidden="true"></i><span>Switch role</span><i class="ic ic-chevron-down ic-sm" aria-hidden="true"></i></summary><div class="dropdown-menu"><div class="dm-head">Visitors and citizens</div><a href="../public/home.html" class="current" aria-current="true"><i class="ic ic-globe" aria-hidden="true"></i><span>Public visitor</span><i class="ic ic-check ic-sm" aria-hidden="true"></i></a><a href="../citizen/home.html"><i class="ic ic-user" aria-hidden="true"></i><span>Beneficiary</span></a><a href="../agent/home.html"><i class="ic ic-user-check" aria-hidden="true"></i><span>Community agent</span></a><a href="../field/tasks.html"><i class="ic ic-map-pin" aria-hidden="true"></i><span>Field officer</span></a><div class="dm-head">Complaint levels</div><a href="../officer/home.html"><i class="ic ic-flag" aria-hidden="true"></i><span>Case officer · L1</span></a><a href="../supervisor/home.html"><i class="ic ic-building" aria-hidden="true"></i><span>Office head · L2</span></a><a href="../district/overview.html"><i class="ic ic-map" aria-hidden="true"></i><span>District officer · L3</span></a><a href="../regional/overview.html"><i class="ic ic-globe" aria-hidden="true"></i><span>Regional director · L4</span></a><a href="../hq/dashboard.html"><i class="ic ic-chart" aria-hidden="true"></i><span>HQ director · L5</span></a><a href="../leader/today.html"><i class="ic ic-star" aria-hidden="true"></i><span>Top leadership · L6</span></a><div class="dm-head">Units</div><a href="../finance/incoming.html"><i class="ic ic-banknote" aria-hidden="true"></i><span>Finance officer</span></a><a href="../integrity/inbox.html"><i class="ic ic-shield" aria-hidden="true"></i><span>Integrity investigator</span></a><a href="../audit/plans.html"><i class="ic ic-clipboard" aria-hidden="true"></i><span>Auditor</span></a><a href="../callcentre/desk.html"><i class="ic ic-phone" aria-hidden="true"></i><span>Call-centre agent</span></a><a href="../admin/users.html"><i class="ic ic-sliders" aria-hidden="true"></i><span>Administrator</span></a><hr><a href="../index.html"><i class="ic ic-grid" aria-hidden="true"></i><span>All roles and demo stories</span></a></div></details><div class="view-switch " role="group" aria-label="Switch between mobile and desktop view"><a class="active" href="#" aria-current="true"><i class="ic ic-smartphone" aria-hidden="true"></i><span>Mobile</span></a><a class="" href="../../desktop/public/track.html"><i class="ic ic-grid" aria-hidden="true"></i><span>Desktop</span></a></div></div></div>
+<div class="phone">
+<header class="app-bar"><div class="status-bar"><span>10:00</span><span class="sb-icons"><i class="sb-sig"></i><i class="sb-bat"></i></span></div><div class="app-bar-row"><h1>Track</h1><div class="row"><a class="app-link" href="login.html">Log in</a></div></div></header>
+<main class="screen">
+<div id="done-get-otp" class="alert success target-alert" role="status"><i class="ic ic-smartphone" aria-hidden="true"></i><div>Code sent to your phone. Enter it on the next screen.</div></div>
+<form action="track-result.html" method="get">
+<div class="field"><label for="cid">Case or tip number <span class="req" aria-hidden="true">*</span></label><input type="text" id="cid" name="cid" value="C-1042" placeholder="e.g. C-1042 or T-88213" required></div>
+<div class="field"><label for="tph">Phone number <span class="req" aria-hidden="true">*</span></label><input type="tel" id="tph" name="tph" value="012-***-4410" required><span class="hint">We send a 6-digit code (OTP) to this number</span></div>
+<a class="btn btn-secondary btn-block" href="#done-get-otp"><i class="ic ic-smartphone" aria-hidden="true"></i> Get OTP</a>
+<div class="cta-bar"><button class="btn btn-primary btn-lg btn-block" type="submit"><i class="ic ic-search" aria-hidden="true"></i> Track</button></div>
+</form>
+<div class="faq"><details open><summary>I lost my case number</summary><div class="faq-a">Open the app and go to <b>Complaints</b>, or call the helpline with your ID number.</div></details><details><summary>Can I track a tip I sent anonymously?</summary><div class="faq-a">Yes. Use the tip number (starts with T). You do not need to give a phone number.</div></details></div>
+
+</main>
+<nav class="bottom-nav" aria-label="Main"><a href="home.html"><i class="ic ic-home" aria-hidden="true"></i><span>Home</span></a><a href="schemes.html"><i class="ic ic-gift" aria-hidden="true"></i><span>Schemes</span></a><a href="transparency.html"><i class="ic ic-chart" aria-hidden="true"></i><span>Open data</span></a><a href="track.html" class="active"><i class="ic ic-search" aria-hidden="true"></i><span>Track</span></a><a href="help.html"><i class="ic ic-help" aria-hidden="true"></i><span>Help</span></a></nav>
+</div>
+</body>
+</html>

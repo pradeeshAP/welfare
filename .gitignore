@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+welfare-demo.zip
+.claude/settings.local.json
